@@ -14,7 +14,7 @@
 role: Infrastructure / Network & TechOps Engineer
 focus: High-availability Linux & virtualization, L3–L7 networking, BGP/DDoS, observability & automation
 exploring: Terraform / OpenTofu · Helm · GitHub Actions · ArgoCD · AWS (VPC, EKS, IAM, S3)
-languages: [English B2 (FCE), German B1, Ukrainian, Russian]
+languages: English B2 (FCE), German B1, Ukrainian, Russian
 ```
 
 <div align="center">
@@ -40,9 +40,9 @@ languages: [English B2 (FCE), German B1, Ukrainian, Russian]
 
 | Domain | Technologies |
 | :--- | :--- |
-| **OS & Containers** | Linux (Ubuntu, Debian, AlmaLinux, CentOS), `systemd`, Docker, Kubernetes (operations & troubleshooting) |
+| **OS & Containers** | Linux (Ubuntu, Debian, AlmaLinux, CentOS), systemd, Docker, Kubernetes (operations & troubleshooting) |
 | **Virtualization & Storage** | Proxmox VE, KVM/QEMU, OpenNebula, ZFS (snapshots, send/recv), CephFS, Thin LVM, StorPool |
-| **Networking & Routing** | TCP/IP, IPv4/IPv6, Policy Routing (`iproute2`, `netplan`), `iptables` / `ipset` / CSF, `tcpdump`, SOCKS5/HTTP Proxies (`3proxy`), VPN |
+| **Networking & Routing** | TCP/IP, IPv4/IPv6, Policy Routing (iproute2, netplan), iptables / ipset / CSF, tcpdump, SOCKS5/HTTP Proxies (3proxy), VPN |
 | **Load Balancing & DNS** | HAProxy, Nginx, LiteSpeed, Anycast DNS, UltraDNS, BGP (Noction IRP), SSL/TLS |
 | **DDoS & Security** | WanGuard (NetFlow), Juniper SRX, Arista, HashiCorp Vault (SSH certs) |
 | **Observability & Logs** | Prometheus, Alertmanager, Grafana, Icinga2, Zabbix, OpenSearch, Kibana, Sentry |
