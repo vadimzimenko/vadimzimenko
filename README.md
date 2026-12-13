@@ -11,7 +11,7 @@
 ---
 
 ```yaml
-role: Infrastructure / Network & TechOps Engineer
+background: Production TechOps, Network Engineering & Linux Infrastructure
 focus: High-availability Linux & virtualization, L3–L7 networking, BGP/DDoS, observability & automation
 exploring: Terraform / OpenTofu · Helm · GitHub Actions · ArgoCD · AWS (VPC, EKS, IAM, S3)
 languages: English B2 (FCE), German B1, Ukrainian, Russian
