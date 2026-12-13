@@ -4,7 +4,7 @@
 
 **Infrastructure · Network · DevOps Engineer**
 
-`Linux` · `L3–L7 Networking` · `Production Troubleshooting` · `Automation`
+`Linux` · `High-Scale Production Ops` · `L3–L7 Networking` · `Observability` · `Automation`
 
 </div>
 
@@ -12,40 +12,47 @@
 
 ```yaml
 role: Infrastructure / Network & TechOps Engineer
-focus: Linux systems, high-availability networking, incident response, Cloud & DevOps
+focus: High-availability Linux & virtualization, L3–L7 networking, BGP/DDoS, observability & automation
+exploring: Terraform / OpenTofu · Helm · GitHub Actions · ArgoCD · AWS (VPC, EKS, IAM, S3)
 languages: [English B2 (FCE), German B1, Ukrainian, Russian]
 ```
 
-### Stack
+<div align="center">
 
-**Systems & Virtualization**  
 ![Linux](https://img.shields.io/badge/Linux-111317?style=flat-square&logo=linux&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu/Debian-111317?style=flat-square&logo=ubuntu&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox%20/%20KVM-111317?style=flat-square&logo=proxmox&logoColor=white)
-![ZFS](https://img.shields.io/badge/ZFS-111317?style=flat-square&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server%20/%20AD-111317?style=flat-square&logo=windows&logoColor=white)
-
-**Networking, Proxies & Security**  
-![MikroTik](https://img.shields.io/badge/MikroTik-111317?style=flat-square&logo=mikrotik&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-111317?style=flat-square&logo=nginx&logoColor=white)
-![HAProxy](https://img.shields.io/badge/HAProxy-111317?style=flat-square&logoColor=white)
-![WireGuard](https://img.shields.io/badge/VPN%20(IPsec%20/%20WireGuard)-111317?style=flat-square&logo=wireguard&logoColor=white)
-![iptables](https://img.shields.io/badge/iptables%20/%20ipset%20/%20ACLs-111317?style=flat-square&logoColor=white)
-![DNS](https://img.shields.io/badge/DNS%20/%20TLS-111317?style=flat-square&logoColor=white)
-
-**Containers, Automation & Backend**  
 ![Docker](https://img.shields.io/badge/Docker-111317?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes%20(Ops)-111317?style=flat-square&logo=kubernetes&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-111317?style=flat-square&logo=kubernetes&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox%20/%20KVM-111317?style=flat-square&logo=proxmox&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-111317?style=flat-square&logo=nginx&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111317?style=flat-square&logo=postgresql&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-111317?style=flat-square&logo=rabbitmq&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-111317?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-111317?style=flat-square&logo=grafana&logoColor=white)
+![Vault](https://img.shields.io/badge/Vault-111317?style=flat-square&logo=vault&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-111317?style=flat-square&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-111317?style=flat-square&logo=gnubash&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js%20/%20TS-111317?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111317?style=flat-square&logo=postgresql&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-111317?style=flat-square&logo=sentry&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-111317?style=flat-square&logo=git&logoColor=white)
+
+</div>
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **OS & Containers** | Linux (Ubuntu, Debian, AlmaLinux, CentOS), `systemd`, Docker, Kubernetes (operations & troubleshooting) |
+| **Virtualization & Storage** | Proxmox VE, KVM/QEMU, OpenNebula, ZFS (snapshots, send/recv), CephFS, Thin LVM, StorPool |
+| **Networking & Routing** | TCP/IP, IPv4/IPv6, Policy Routing (`iproute2`, `netplan`), `iptables` / `ipset` / CSF, `tcpdump`, SOCKS5/HTTP Proxies (`3proxy`), VPN |
+| **Load Balancing & DNS** | HAProxy, Nginx, LiteSpeed, Anycast DNS, UltraDNS, BGP (Noction IRP), SSL/TLS |
+| **DDoS & Security** | WanGuard (NetFlow), Juniper SRX, Arista, HashiCorp Vault (SSH certs) |
+| **Observability & Logs** | Prometheus, Alertmanager, Grafana, Icinga2, Zabbix, OpenSearch, Kibana, Sentry |
+| **Databases & Brokers** | PostgreSQL (Patroni HA), MySQL, RabbitMQ |
+| **Mail Infrastructure** | Postfix, Exim, rspamd, ZoneMTA |
+| **Automation & Backend** | Python, Bash, Node.js / TypeScript, Git, AI Workflow Automation |
 
 ---
 
-> Most production infrastructure, automation, and commercial projects live in private repositories under NDA. Public repositories here are personal utilities and experiments.
+> Most of my production infrastructure, incident playbooks, and commercial work live in private repositories under NDA. Public repositories here are personal utilities and experiments.
 
 <div align="center">
 
