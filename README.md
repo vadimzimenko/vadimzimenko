@@ -41,13 +41,13 @@ languages: English B2 (FCE), German B1, Ukrainian, Russian
 | Domain | Technologies |
 | :--- | :--- |
 | **OS & Containers** | Linux (Ubuntu, Debian, AlmaLinux, CentOS), systemd, Docker, Kubernetes (operations & troubleshooting) |
-| **Virtualization & Storage** | Proxmox VE, KVM/QEMU, OpenNebula, ZFS (snapshots, send/recv), CephFS, Thin LVM, StorPool |
+| **Virtualization & Storage** | Proxmox VE, KVM/QEMU, OpenNebula, ZFS (snapshots, send/recv), CephFS, Thin LVM |
 | **Networking & Routing** | TCP/IP, IPv4/IPv6, Policy Routing (iproute2, netplan), iptables / ipset / CSF, tcpdump, SOCKS5/HTTP Proxies (3proxy), VPN |
-| **Load Balancing & DNS** | HAProxy, Nginx, LiteSpeed, Anycast DNS, UltraDNS, BGP (Noction IRP), SSL/TLS |
-| **DDoS & Security** | WanGuard (NetFlow), Juniper SRX, Arista, HashiCorp Vault (SSH certs) |
+| **Load Balancing & DNS** | HAProxy, Nginx, LiteSpeed, Anycast DNS, BGP Routing, SSL/TLS |
+| **DDoS & Security** | NetFlow DDoS Mitigation, Enterprise Firewalls & Switching, HashiCorp Vault (SSH certs) |
 | **Observability & Logs** | Prometheus, Alertmanager, Grafana, Icinga2, Zabbix, OpenSearch, Kibana, Sentry |
 | **Databases & Brokers** | PostgreSQL (Patroni HA), MySQL, RabbitMQ |
-| **Mail Infrastructure** | Postfix, Exim, rspamd, ZoneMTA |
+| **Mail Infrastructure** | Postfix, Exim, rspamd (Antispam & Mail Relays) |
 | **Automation & Backend** | Python, Bash, Node.js / TypeScript, Git, AI Workflow Automation |
 
 ---
